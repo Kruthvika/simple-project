@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../src/output.css">
+</head>
+<body class="bg-stone-100">
+    <header>
+        <nav class="flex  w-full justify-between bg-white">
+            <div class="flex w- justify-between h-[50px] w-full bg-no-repeat bg-[length:100%_50px]">
+                <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-44005d.svg" alt="">
+                
+            </div>
+            <div class=" flex px-[300px] py-[5px] items-center border-2 to-black">
+                <input type="text" placeholder="Search for,Products,Brands and More">
+            </div>
+
+            <div class="flex  w-full justify-around list-none items-center">
+                <li><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAA7xJREFUSEvFl3fIj2sYxz/IHp2yZcXhhMimKBIiK1mHhMg4ji0kOyMroyQzf8geGQkndLJHiMieiZAie7u/uh7dv9vveZ+fv1z1ej33te5rfa/7zcZvomy/yS+/6jg7UB+oAJSySz8EbgGnga+ZBpKp47+A4UBnoGiM8afAZmARcDPpAkmOCwPLgU5Jhjy+ot4CDAaexell5bgccAD405RlcDdw1vsRq4791APawI/yXQVaAA/SOY9zrHSeA0qb0n3gb+BEQuSNgPVAWU9PF3oS6qVznBM4ak0k+TXAMOCVKecDWlmDSf86sA94b/wCwBKgt32fdJlrDHz2nadzPBsYZ0Jy2tdTUPr3uBpWCyK4AHQA7nnn0u1j3zOBiVk5VorUkYpa6a0KvDaFXMA1oHxMum+bfBR5IeCKjd1HoJJ/sTDihcAIM6x6HfecTAMmu5t/AoYAG42nqKQnW5OAGZ5OM+CgfS8ARkc837H+/wgo7rrzjFfjSPYiUN3dfJ3LSs8g6k1AV+v2ugHvPFDTMqhSfSffsRrgiJ0LBEYGBt4BuYFZwISAp7PxLqKXgFLskxrtXztoYAiX4lidu9gEugBbAwOXrYZrgV4BT1no4ZDtkmXFZ3e3EdPZP8CyMGJ13XTTKJIGdYRgA2ys1On/maxGSx2cF1jqRRc5V8NG3a5pmRs6VmrVACItANXbp4KAoi4TnEefd4Ealm5fpKS7sBaJaJQ1YkqqlV6BvKitzWvoQ0ZWGjT6vG0uQ0PTXDayJagVaclINsVxQw8SNTZR2tMFWNmhW3Nj7HUodScmCzqe4v6ZanytVE1MiuM8rviPrSt3AB0DY9rFaiDNt0BENRW9dQilNB8GNFZfAr1dbszaOXx4bqP6IXSs79UGkRodgbu6VCTUUWQVs4hMrBtAa3sY6Fvze8qNoFBvhSvFwEg/RK4mwP/G1FqrDWgnaxUWs3PdWGASQWl+ayoZF2kT1XI48MLht8BDlxYJJ47FOdb5TrcS25uAbqmGUqpEgjyNjDLik8okHJhjh2oglSBCuO3hYyLddvrDIgrHRnM8KCHVq4B+gYxmWFArVPtBcQ+BKsAhhzIlPFl1cQT4cf5bAvs9prBA5VPtUyirp48aSfWOXiFa5CqDUEqG9KTJYWAj2f5WEnW/SJE2tY7/6aJJjz29NgRzY7zxScj299rOs3q/iRNOchzpKer5brF3S/C6ARgb98DLpMZx9oXXesxrr+q3SC8PAYh+R++ypKz88l8SiQYzFcg01Znay1juGzC8sh8i2SWvAAAAAElFTkSuQmCC"/>Login</li>
+                <li> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAg5JREFUSEvN1kuoTXEUx/HPFeURE+FmRDIQAxMDMjLgDiR5pJgpkjIwUAxEymNgoJsSKSMyQBkowkiMGChk4FEeIQYiA49w1u1/ardd5/z32ec4/nUGZ+/1X9//Wuu31v4P6NMa6BPXfwGehfjF+ox7vcxGMeL92FeAPcEQnvbiAK3AwbuPhb0GF1O9BjsScCludxv+N3FNxVuMxTls+lfg4JzFRnzDKnytCX+BZ00frdopUnyrJqy8fR0uxsN2ffwA87sI34wzOeCtOJnAh3C9g0McxBL8wDR8zAFPxBtMSdDlFcGT8AHjcQHrc2rctBlOrfWrIbi5FQdKMWMrcaUKeA5iisU6hp0Vor6DxXiPQfysAg7bm1iGT5ie2VqzC+1zFLuKB26n6qbt2lSj+L8FpzOiDjHuSXbz8LgT8JgG8HVK16OMFouAXmEm7jZqu6h80NyIY99eHEgOoh+ft4g6ev94er8dJ+qAQxwv0/zOyPSIyfekiZHe7STVzT2nUo1zwTF8to1mXCXVsT9qHfWakEH+kuob/f/H6gQc02sGLqUrUtlpTKv4GLzDjTQqa4MjbU2hXMbqUYI5jw3peQybGDq1wVexInmJiEJw5RUXiMhIrGvp3lYbvBuH2zgtHi4GyJFuRByaiNk9ufGleZhuJ2W/4xpTbkGqf9xQuyKuDDHnmVRVdZ7XDKu+gX8DZYZWH5jfbOUAAAAASUVORK5CYII="/> cart</li>
+                <li>Become a Seller</li>
+            </div>
+         </nav>
+    </header>
+
+    <div class="bg-white h-[150px] relative top-3 flex justify-around list-none items-center">
+        <li><img src="https://rukminim1.flixcart.com/flap/80/80/image/29327f40e9c4d26b.png?q=100" alt="">Kilos</li>
+        <li><img src="https://rukminim1.flixcart.com/flap/80/80/image/22fddf3c7da4c4f4.png?q=100" alt="">Mobiles</li>
+        <li><img src="https://rukminim1.flixcart.com/fk-p-flap/80/80/image/0d75b34f7d8fbcb3.png?q=100" alt="">Fashion</li>
+        <li><img src="https://rukminim1.flixcart.com/flap/80/80/image/69c6589653afdb9a.png?q=100" alt="">Electonices</li>
+        <li><img src="https://rukminim1.flixcart.com/flap/80/80/image/ab7e2b022a4587dd.jpg?q=100" alt="">Home&Forniture</li>
+        <li><img src="https://rukminim1.flixcart.com/fk-p-flap/80/80/image/0139228b2f7eb413.jpg?q=100" alt="">Appliances</li>
+        <li><img src="https://rukminim1.flixcart.com/flap/80/80/image/71050627a56b4693.png?q=100" alt="">Flights Booking</li>
+        <li> <img src="https://rukminim1.flixcart.com/flap/80/80/image/dff3f7adcf3a90c6.png?q=100" alt="">Beauty,Toys&Mopre</li>
+        <li><img src="https://rukminim1.flixcart.com/fk-p-flap/80/80/image/05d708653beff580.png?q=100" alt="">Two wheelers</li>
+
+    </div>  
+
+    <div class="relative left-10 top-5">
+        <div class="bg-white h-[200px] w-[95%]   ">
+            <div class="h-[500px] w-full bg-no-repeat">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/18de31e52e204bee.jpg?q=20" alt="">
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/c1bf4e97384ebd48.jpg?q=20" alt=""> -->
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/10d4132940d94a13.jpeg?q=20" alt=""> -->
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/173cacfaf069fe7d.png?q=20" alt=""> -->
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/2a424b4ce6a5f5b2.jpg?q=20" alt=""> -->
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/1d4456d79592a9fe.jpg?q=20" alt=""> -->
+            <!-- <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/1d4456d79592a9fe.jpg?q=20" alt=""> -->
+           </div> 
+        </div>
+    
+        <div  class=" h-[300px] w-full relative top-20 "><h1 class="font-extrabold ">Top Offers</h1>
+            <div class="  bg-white h-[380px] w-[70%] list-none flex justify-around items-center  bg-no-repeat  ">
+                <li><img src="" alt=""><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/6/d/n/3-bz305-3-bizzaro-rose-gold-original-imah4y3yzdzgshhb.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Women's Sandles</h1>
+                    <h1 class="font-extrabold">From 199 </h1>
+                </li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/w/b/0/6-kia-206-6-action-pink-blue-original-imahfu9cpjffdntf.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Women's shoes</h1>
+            <h1 class="font-extrabold">Min 50%off</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/ethnic-set/i/w/k/xxl-941-jaffry-embroidery-original-imah8ag3rfyvemkf.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Kurta Sets</h1>
+            <h1 class="font-extrabold">min.70%off</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/n/t/v/8-745-8-white-walkers-blue-original-imah8xp2ksmrrhun.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Top Reated Style!</h1>
+            <h1 class="font-extrabold">under 499</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/b/i/i/-original-imah9a3fpgbxwawp.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Rebok,HRX...</h1>
+            <h1 class="font-extrabold">Min.70%off</h1></li>
+    
+    
+            </div >
+    
+            <div class=" bg-white  h-[300px] w-[250px] relative bottom-[380px] left-3/4 bg-no-repeat">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/530/810/image/147ccb5f3b7d7035.jpeg?q=20" alt="" height="300px" width="250px">
+                
+    
+            </div>
+    
+        </div>
+    
+        <div class=" relative top-[200px] " >
+            <h1 class="font-extrabold">Best Deals on SmartPhone</h1>
+            <div class="bg-white h-[350px] w-[96%]  list-none left-[40px] bg-no-repeat flex justify-around  items-center  bg-[length:100px_300px]">
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/p/o/i/-original-imah4kfuzzxz6tvn.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>Motorola edge</h1>
+                 <h1 class="font-extrabold">Just₹20,999</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/p/o/i/-original-imah4kfuzzxz6tvn.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>Vivo T3 5G</h1>
+            <h1 class="font-extrabold">From₹16,999</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/h/l/d/-original-imah3ajbqw7y7yhg.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>CMF Phone</h1>
+               <h1 class="font-extrabold">Just₹12,999</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/m/e/3/-original-imah37gwn2xbvzhy.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>Oppo K12x 5G</h1>
+               <h1 class="font-extrabold">From₹10,999</h1></li>
+                <!-- <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/o/v/c/g35-5g-pb3h0001in-motorola-original-imah7c6xqfsptyzx.jpeg?q=70" alt=""></li> -->
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/b/n/-original-imahyuhfzvybhaat.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>Realme P1 5G</h1>
+                <h1 class="font-extrabold">From₹13,999</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/w/y/e/-original-imah7z8pugwfpcbe.jpeg?q=70" alt="" height="200px" width="200px">
+                <h1>Redmi Note 14pro</h1>
+                <h1 class="font-extrabold">From₹29,999</h1></li>
+            </div>
+    
+        
+        </div>
+    
+        <div class=" w-[95%] relative top-[250px] list-none">
+    
+            <div class="bg-no-repeat flex justify-around items-center">
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/b56e10b3081ebd7d.jpg?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/473e0b52208280aa.jpg?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/7e7e3e5c9c180eaa.jpg?q=20" alt="" width="95%"></li>
+    
+            </div>
+    
+            <div class="bg-no-repeat flex justify-around items-center relative top-5">
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/1bee3fccb0ed0ba1.jpg?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/03601c221e4e734c.png?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/6552f05687d35da3.jpg?q=20" alt="" width="95%"></li>
+    
+            </div>
+    
+            <div class="bg-no-repeat flex justify-around items-center relative top-10">
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/b5ab5d14e85f24a2.jpg?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/5a76d34a480145b4.png?q=20" alt="" width="95%"></li>
+                <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/096169c03356adf2.jpg?q=20" alt="" width="95%"></li>
+                
+            </div>
+        </div>
+
+        <div class=" h-[600px] w-[96%] relative top-80 flex justify-around items-center list-none ">
+            <div class=" h-[600px] w-full">
+                <h1 class="font-extrabold text-2xl">Summer Essentials</h1>
+                <div class="flex justify-around items-center">
+                    <li class="border-solid border-black border-2 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/s/i/u/-original-imah76jt64ffmwg4.jpeg?q=70" alt="" height="200px" width="200px">
+                        <h1>Smart watches</h1>
+                        <h1 class="font-extrabold">Min.40% Off</h1>
+                    </li>
+                    <li class="border-solid border-black border-2 relative right-3 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/speaker/i/x/x/-original-imah895cvzpwqqfq.jpeg?q=70" alt="" height="200px" width="200px">
+                        <h1>Vechicles</h1>
+                        <h1 class="font-extrabold">Hand-Picked</h1>
+                    </li>
+                </div>
+                <div class=" w-[95%] flex justify-around items-center relative top-5 left-1 p-2">
+                    <li class="border-solid border-black border-2">
+                        <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/electric-bike-scooter/t/o/u/2-2-kwh-with-charger-iqube-2-2-kwh-disc-booking-for-ex-showroom-original-imah4zsqbg5hacaj.jpeg?q=70" alt="" height="200px" width="200px"><br>
+                        <h1>Speakers</h1>
+                        <h1 class="font-extrabold">Special Offers</h1>
+                    </li>
+                    <li class="border-solid border-black border-2 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sunglass/t/l/l/large-honey-singh-new-dannilo-original-imah6s8z6wx27ffr.jpeg?q=70" alt="" height="200px" width="200px">
+                        <br>
+                        <h1>Sunglasses</h1>
+                        <h1 class="font-extrabold">Min.50% Off</h1>
+                       
+                    </li>
+                </div>
+
+            </div>
+
+            <div class="bg-red-300 h-[600px] w-[95%]">
+                <h1 class="font-extrabold text-2xl">Season's Top Picks</h1> 
+                <div class="flex justify-around items-center">
+                    <li class="border-solid border-black border-2 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/nut-dry-fruit/g/q/z/250-mix-dry-fruit-panchmeva-250gm-jar-1-mason-jar-nature-aahar-original-imah8hb3k5syspyq.jpeg?q=70" alt="" height="120px" width="170px">
+                        <h1>Dry fruit,Nut & Seed</h1>
+                        <h1 class="font-extrabold">Min.40% Off</h1>
+                    </li>
+                    <li class="border-solid border-black border-2 relative right-3 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/gown/p/t/s/20-s-full-sleeve-stitched-heart-gown-freydis-50-original-imah28tfd33nzgzg.jpeg?q=70" alt="" height="120px" width="170px">
+                        <h1>Women's  Gowns</h1>
+                        <h1 class="font-extrabold">Min.50% Off</h1>
+                    </li>
+                </div>
+                <div class=" w-[95%] flex justify-around items-center relative top-2 left-5 p-2">
+                    <li class="border-solid border-black border-2 relative  right-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/fabric/r/e/j/yes-2-2-m-unstitched-2-5-m-sc-black-flower-gbg-anirav-original-imaghfuj4eyqrsz4.jpeg?q=70" alt="" height="120px" width="150px">
+                        <h1>Womens Dress</h1>
+                        <h1 class="font-extrabold">Special Offers</h1>
+                    </li>
+                    <li class="border-solid border-black border-2 p-1">
+                        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/lipstick/l/j/9/-original-imagz7uewrprxykk.jpeg?q=70" alt="" height="150px" width="170px">
+                        
+                        <h1>Mops</h1>
+                        <h1 class="font-extrabold">Min.50% Off</h1>
+                       
+                    </li>
+                </div>
+                
+
+            </div>
+
+            <div class="bg-red-800 h-[600px] w-[95%] bg-no-repeat p-3">
+               <li>
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jacket/s/y/f/-original-imagyj95afhctgfh.jpeg?q=70" alt="" height="600px" width="100%">
+               </li>
+
+
+            </div>
+
+
+
+        </div>
+
+        <div class=" h-[320px] w-[96%] relative top-[380px] bg-no-repeat">
+            <img src="https://rukminim2.flixcart.com/fk-p-flap/1600/350/image/8f0bb7dd1533286d.jpg?q=20" alt="" height="200px" width="100%">
+
+        </div>
+
+       
+        <div class=" w-[98%] relative top-[400px] list-none bg-no-repeat flex justify-around items-center">
+            <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/02de62894abb0efc.jpg?q=20" alt="" width="95%"></li>
+            <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/3a35d0c0bb91d02a.jpg?q=20" alt="" width="95%"></li>
+            <li><img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/aa3c181b834bbe2a.png?q=20" alt="" width="95%"></li>
+
+        </div>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+        <!--  -->
+        <div  class=" h-[450px] w-full relative top-20 "><h1 class="font-extrabold ">Electronics Items</h1>
+            <div class="  bg-white h-[300px] w-[97%] list-none flex justify-around items-center  bg-no-repeat  ">
+                <li><img src="" alt=""><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/projector/w/w/o/zeb-pixaplay-20-5-2-zeb-pixaplay-20-full-hd-zebronics-original-imagrhdqwyxzheyw.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Deals on Projectors</h1>
+                    <h1 class="font-extrabold">From₹5,579 </h1>
+                </li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/usb-gadget/r/x/8/sd-tf-cards-reader-2-usb-3-0-ports-bestor-original-imah386vavzbwz3z.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>USB's Gadgetes</h1>
+            <h1 class="font-extrabold">From₹599</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/k79dd3k0/pendrive/type-a-to-type-c/q/e/m/sandisk-sdddc3-032g-i35-original-imafpjhvjfzbujxf.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Mobile storege</h1>
+            <h1 class="font-extrabold">From₹799</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/keyboard/desktop-keyboard/t/h/f/zeb-kkb-3-zebronics-original-imah4ux5kad7fgns.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Gaming accessories</h1>
+            <h1 class="font-extrabold">From₹299</h1></li>
+                <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/keyboard/laptop-keyboard/k/9/t/key7-combo-keyboard-mouse-combo-set-with-2-4ghz-1200-dpi-original-imagvr8csghzsvn6.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>Mouse & Keybords </h1>
+            <h1 class="font-extrabold">From₹299</h1></li>
+            <li><img src="https://rukminim2.flixcart.com/image/612/612/kdxfc7k0/pendrive/type-a-to-type-c/6/u/v/sandisk-sdddc4-064g-i35-original-imafupgsauueespn.jpeg?q=70" alt="" height="200px " width="150px">
+                <h1>PenDrives </h1>
+            <h1 class="font-extrabold">From₹499</h1></li>
+           </div >
+
+            <!--  -->
+            <div class=" w-[97%] relative top-[50px] list-none">
+    
+                <div class="bg-no-repeat flex justify-around items-center">
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/9c66b0c3e2b94b03.jpg?q=20" alt="" width="97%"></li>
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/742fcae1fcc3dab7.jpg?q=20" alt="" width="97%"></li>
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/1cefbf36e0e24c1e.jpg?q=20" alt="" width="97%"></li>
+        
+                </div>
+        
+                <div class="bg-no-repeat flex justify-around items-center relative top-5">
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/9932fc4a6c71c691.jpg?q=20" alt="" width="97%"></li>
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/9932fc4a6c71c691.jpg?q=20" alt="" width="97%"></li>
+                    <li><img src="https://rukminim1.flixcart.com/fk-p-flap/520/280/image/05582df9755f1230.png?q=20" alt="" width="97%"></li>
+        
+                </div>
+        
+                <div class="bg-no-repeat flex justify-around items-center relative top-10">
+                    <img src="https://rukminim1.flixcart.com/fk-p-flap/1620/270/image/258ed68f459a52d2.jpeg?q=20" alt="" width="100%">
+                   
+                    
+                </div>
+            </div>
+
+            <!--  -->
+            <div  class=" h-[450px] w-full relative top-32 "><h1 class="font-extrabold ">Top Furniture Deals</h1>
+                <div class="  bg-white h-[300px] w-[97%] list-none flex justify-around items-center  bg-no-repeat  ">
+                    <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/bean-bag/p/r/b/xxxl-evfkfbb-04-star-original-imah83zkjfgmdsdu.jpeg?q=70" alt="" height="200px " width="150px">
+                        <h1>Bean Bag</h1>
+                        <h1 class="font-extrabold">From₹999 </h1>
+                    </li>
+                    <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/office-study-chair/t/4/s/1-pvc-polyvinyl-chloride-50-sniper-gaming-chair-office-chair-original-imagtr9gqebzf7mc.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Office Chairs</h1>
+                 <h1 class="font-extrabold">From₹2,490</h1></li>
+                    <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/tv-entertainment-unit/e/9/u/39-136-particle-board-18-1-xo600909-madesa-54-55-white-original-imah65urqbbjhtza.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Tv Units</h1>
+                 <h1 class="font-extrabold">From₹2,799</h1></li>
+                    <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/wardrobe-closet/v/e/o/-original-imah3cresxapvd3t.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Wardobe</h1>
+                  <h1 class="font-extrabold">From₹6,990</h1></li>
+                    <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sofa-sectional/o/l/t/symmetrical-77-taupe-880-na-no-48-56101502sd04423-godrej-interio-original-imah8ewcvfgcamqt.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Sofas </h1>
+                 <h1 class="font-extrabold">From₹6,990</h1></li>
+                 <li><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/recliner/x/l/v/1-seater-velvet-green-velvet-jb-sierra-velvet-manual1r-rc-1s-original-imah77xjfsfeh55z.jpeg?q=70" alt="" height="200px " width="150px">
+                    <h1>Recliner       </h1>
+                  <h1 class="font-extrabold">From₹8,599</h1></li>
+                 </div >
+
+
+            <!--  -->
+            <div class="bg-black flex justify-around items-center text-white relative top-10">
+                <div class="bg-black w-full flex justify-around items-center  text-white">
+                    <div class="w-[70%] relative left-10 ">
+                        <h1 class="text-gray-300">About</h1>
+                        <br>
+                        <li>Contact us</li>
+                        <li>About Us</li>
+                        <li>Careers</li>
+                        <li>Flipcart Stories</li>
+                        <li>Press</li>
+                        <li>Corparate information </li>
+
+
+                    </div>
+                    <div class="w-[70%] relative left-[50px] top-[-40px]">
+                        <h1 class="text-gray-300">Group Companies</h1>
+                        <br>
+                        <li>Myntra</li>
+                        <li>Cleartrip</li>
+                        <li>Shopsy</li>
+
+                    </div>
+                    <div class="w-[70%] relative left-[100px] top-[-20px]">
+                        <h1 class="text-gray-300">Help</h1>
+                        <br>
+                        <li>Payments</li>
+                        <li>Shipping</li>
+                        <li>Cancellations & Returns</li>
+                        <li>FAQ</li>
+
+                    </div >
+                    <div class="w-[70%] relative left-[150px] top-[-10px]">
+                        <h1 class="text-gray-300">Consumers Policy</h1><br>
+                        <li>Cancellations & Returns</li>
+                        <li>Terms & Uses</li>
+                        <li>Securitys</li>
+                        <li>Privacy</li>
+                        <li>Sitemap</li>
+
+                    </div>
+
+                </div>
+
+                <div class="flex justify-center items-center">
+                    <div class="relative left-[350px]"> 
+                        <h1 class="text-gray-300">Mail us</h1><br>
+                        <p class="w-[40%]">Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India</p>
+
+                    </div>
+                    <div class="relative left-[130px]">
+                        <h1 class="text-gray-300">Registared Office Address</h1><br>
+                        <p class="w-[60%]">Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India <br>
+
+                            CIN: U51109KA2012PTC066107 <br>
+                            
+                            Telephone: 044-45614700/044-67415800</p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!--  --> <hr>
+            <div class="h-[100px] bg-black flex justify-around items-center text-white relative top-10">
+                <li>Become a Seller</li>
+                <li>adverties</li>
+                <li>Gift cards  </li>
+                <li>Help Center</li>
+                <li>2007-2025 Flipcart.com</li>
+                
+
+            </div>
+
+            
+
+
+
+
+
+
+
+
+
+
+        </div>
+     
+        
+
+
+
+
+       
+
+
+
+    </div>
+   
+
+
+
+    
+</body>
+</html>

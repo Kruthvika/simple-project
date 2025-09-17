@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primitive datatypes</title>
+</head>
+<body>
+ <script>
+    //boolean
+    let a=10;
+    let b=10;
+    console.log(a==b);
+
+    //null
+    let c=null;
+    console.log(c);
+
+    //undefined
+    let str;
+    console.log(str);
+
+    //bigint
+    let x=123456;
+    console.log(typeof x);
+
+    let y=1234556n;
+    console.log(typeof y);
+
+    let z=BigInt(12356446)
+    console.log(typeof z);
+
+    let n=BigInt("1255647")
+    console.log(typeof n);
+
+    //Symbol
+    let str1="hello";
+    let str2="hello";
+    console.log(str1==str2);
+
+    let sym=Symbol("hello");
+    let sym1=Symbol("hello");
+    console.log(sym==sym1);
+    console.log(sym);
+    
+    //typeof
+    console.log(typeof 10);
+    console.log(typeof "hello");
+    console.log(typeof true);
+    console.log(typeof undefined);
+    console.log(typeof null);
+    console.log(typeof 1n);
+    console.log(typeof Symbol("hello"));
+
+ </script>   
+</body>
+</html>
